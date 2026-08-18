@@ -237,6 +237,7 @@ distribgetrows(cls,'mtc[mtc$cyl == 8,]')
 mtc[mtc$cyl == 8,]
 
 # same for data.tables
+library(data.table)
 mtc <- as.data.table(mtc)
 setkey(mtc,cyl)
 distribsplit(cls,'mtc')

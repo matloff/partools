@@ -1,5 +1,7 @@
 
-import(parallel,stats,utils,data.table,pdist,regtools)
+import(parallel,stats,utils,pdist,regtools)
+
+importFrom(data.table, as.data.table, is.data.table, fread)
 
 importFrom("methods", "new")
 

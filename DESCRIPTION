@@ -36,7 +36,8 @@ Description: Miscellaneous utilities for parallelizing large
    "Software Alchemy" method for parallelizing most statistical methods,
    presented in N. Matloff, Parallel Computation for Data Science,
    Chapman and Hall, 2015.  Includes a debugging aid.
-Depends: regtools,parallel,stats,utils,data.table,pdist,methods
+Depends: regtools,parallel,stats,utils,pdist,methods
+Imports: data.table
 Suggests: rpart,e1071,testthat
 ByteCompile: yes
 NeedsCompilation: no
