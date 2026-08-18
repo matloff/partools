@@ -239,7 +239,7 @@ distribcounts <- function(cls,xnames,dataname) {
 
 # determine whether the distributed object dataname is a data.table
 distribisdt <- function(cls,dataname) {
-   rcmd <- paste('is.data.table(',dataname,')',sep='')
+   rcmd <- paste('data.table::is.data.table(',dataname,')',sep='')
    clusterExport(cls,"rcmd",envir=environment())
    clusterEvalQ(cls,docmd(rcmd))[[1]]
 }
